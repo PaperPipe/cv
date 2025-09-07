@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>CV — Muhammad Azoya Shofwan</title>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root{
+      --bg:#ffffff; --ink:#0f172a; --muted:#475569; --line:#e2e8f0; --chip:#f1f5f9; --accent:#111827;
+    }
+    *{box-sizing:border-box}
+    html,body{margin:0;padding:0;background:var(--bg);color:var(--ink);font:15px/1.6 "Montserrat",system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+    a{color:inherit;text-decoration:none;border-bottom:1px solid var(--line)}
+    .page{max-width:900px;margin:32px auto;padding:28px 28px 40px;background:#fff;border:1px solid var(--line);border-radius:16px}
+    header{display:grid;grid-template-columns:1fr auto;gap:16px;align-items:center;border-bottom:2px solid var(--line);padding-bottom:16px;margin-bottom:18px}
+    .name{font-weight:700;font-size:28px;letter-spacing:.3px}
+    .meta{color:var(--muted);display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+    .chip{background:var(--chip);padding:6px 10px;border-radius:999px;border:1px solid var(--line);font-size:13px}
+    section{margin:18px 0 6px}
+    h2{font-size:15px;letter-spacing:.1em;text-transform:uppercase;margin:14px 0 8px;color:var(--accent)}
+    .cols{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+    .item{padding:12px;border:1px solid var(--line);border-radius:12px}
+    .role{display:flex;justify-content:space-between;gap:12px}
+    .role b{font-weight:600}
+    .time{color:var(--muted);font-size:12px;white-space:nowrap}
+    ul{margin:8px 0 0 18px}
+    li{margin:4px 0}
+    .skills{display:flex;flex-wrap:wrap;gap:8px}
+    .skills .chip{font-weight:600}
+    .qrbox{display:flex;align-items:center;gap:14px;padding:12px;border:1px dashed var(--line);border-radius:12px;background:#fafafa}
+    .small{font-size:13px;color:var(--muted)}
+    .print-btn{display:inline-block;margin:6px 0 0;padding:8px 12px;border:1px solid var(--line);border-radius:10px;cursor:pointer;background:#fff}
+    @media (max-width:720px){.cols{grid-template-columns:1fr}}
+    /* Print (A4) */
+    @page{size:A4;margin:14mm}
+    @media print{
+      .page{border:none;border-radius:0;box-shadow:none;margin:0;padding:0}
+      .print-btn{display:none}
+      a{border-bottom:none}
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <header>
+      <div>
+        <div class="name">Muhammad Azoya Shofwan</div>
+        <div class="meta">
+          <span class="chip">📞 087820511514</span>
+          <span class="chip">✉️ azoya2207@gmail.com</span>
+          <span class="chip">📍 Jakarta, Indonesia</span>
+          <a class="chip" href="https://github.com/PaperPipe" target="_blank" rel="noopener">🌐 GitHub</a>
+          <a class="chip" href="https://www.linkedin.com/in/azoya-undefined-843a73286/" target="_blank" rel="noopener">in LinkedIn</a>
+        </div>
+      </div>
+      <!-- QR to GitHub -->
+      <div class="qrbox">
+        <img alt="QR ke GitHub Portfolio" width="96" height="96"
+             src="https://api.qrserver.com/v1/create-qr-code/?size=192x192&margin=0&data=https://github.com/PaperPipe" />
+        <div class="small">
+          Pindai untuk melihat portfolio GitHub.<br>
+          <b>Link:</b> github.com/PaperPipe
+        </div>
+      </div>
+    </header>
+
+    <section>
+      <h2>Profil Singkat</h2>
+      <div class="item">
+        Lulusan <b>SMK Ristek Kikin</b> tahun <b>2025</b> jurusan <b>Teknik Komunikasi Jaringan</b> dengan minat pada teknologi jaringan,
+        penulisan, dan konten digital. Menguasai dasar konfigurasi perangkat <b>Cisco</b>, <b>copywriting</b>, serta <b>editing</b>.
+        Siap belajar cepat dan berkontribusi di lingkungan kerja profesional.
+      </div>
+    </section>
+
+    <section class="cols">
+      <div>
+        <h2>Riwayat Pendidikan</h2>
+        <div class="item">
+          <div class="role">
+            <b>SMK Ristek Kikin — Teknik Komunikasi Jaringan</b>
+            <span class="time">Lulus 2025</span>
+          </div>
+          <ul>
+            <li>Fokus: jaringan komputer, routing & switching dasar, topologi & dokumentasi jaringan.</li>
+            <li>Aktivitas/Organisasi: [opsional, isi jika ada].</li>
+          </ul>
+        </div>
+
+        <h2>Keterampilan Teknis</h2>
+        <div class="item">
+          <div class="skills">
+            <span class="chip">Cisco (routing & switching dasar)</span>
+            <span class="chip">Copywriting</span>
+            <span class="chip">Editing Video</span>
+            <span class="chip">Editing Foto</span>
+          </div>
+        </div>
+
+        <h2>Bahasa</h2>
+        <div class="item">
+          <div class="skills">
+            <span class="chip">Indonesia — Native</span>
+            <span class="chip">Inggris — Dasar/Menengah</span>
+          </div>
+        </div>
+      </div>
+
+      <div>
+        <h2>Pengalaman</h2>
+        <div class="item">
+          <div class="role">
+            <b>Magang Jaringan — [Nama Perusahaan/Instansi]</b>
+            <span class="time">[MM/YYYY – MM/YYYY]</span>
+          </div>
+          <ul>
+            <li>Membantu instalasi & konfigurasi router/switch Cisco untuk jaringan kantor/sekolah.</li>
+            <li>Menyusun dokumentasi topologi & panduan dasar troubleshooting.</li>
+            <li>Mendukung pemeliharaan jaringan (monitoring konektivitas, pengecekan port/VLAN).</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <button class="print-btn" onclick="window.print()">🖨️ Cetak / Simpan PDF</button>
+  </div>
+</body>
+</html>
